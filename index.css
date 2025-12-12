@@ -1,0 +1,154 @@
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("/fonts/SourceSansPro-Regular.otf");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("/fonts/SourceSansPro-It.otf");
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("/fonts/SourceSansPro-Light.otf");
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("/fonts/SourceSansPro-Bold.otf");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("/fonts/SourceSansPro-BoldIt.otf");
+  font-weight: 700;
+  font-style: italic;
+}
+
+/* General Selectors + Header */
+
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: "Source Sans Pro", sans-serif;
+    font-weight: normal;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #C6C6C6;
+    height: 67px;
+}
+
+section {
+    margin-bottom: 50px;
+}
+
+p {
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    width: 34px;
+    height: auto;
+    border-radius: 50%;
+    margin-right: 15px;
+}
+
+button {
+    background-color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.logo {
+    width: 127px;
+    height: auto;
+    margin-left: 10px;
+}
+
+/* Upper Half of Post Content */
+
+.poster-profile-pic {
+    margin-right: 7px;
+}
+
+.post-heading {
+    margin: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.post-heading-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 100%;
+}
+
+.post-image {
+    width: 100%;
+    height: auto;
+    border-radius: 0;
+}
+
+.poster-name, .description span, .likes {
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.location-text {
+    font-weight: 400;
+    font-size: 12px;
+}
+
+/* Lower Half of Post Content */
+
+.bottom-buttons {
+    margin: 15px 0 0 10px;
+}
+
+.bottom-buttons img {
+    margin-right: 5px;
+}
+
+.likes {
+    margin: 8px 0 0 13px;
+}
+
+.like-btn {
+    padding: 0;
+    margin-right: 5px;
+}
+
+.description {
+    font-size: 13px;
+    margin: 12px 0 16px 13px;
+}
+
+.btn-img {
+    width: 25px;
+    height: auto;
+}
+
+.btn:hover, .btn:active, .btn:focus {
+    outline: none;
+    opacity: 0.4;
+}
+
+.comment-link {
+    margin-right: 5px;
+}
